@@ -1,0 +1,60 @@
+{
+  "expo": {
+    "name": "JARVIS Mobile",
+    "slug": "jarvis-mobile",
+    "version": "0.1.0",
+    "orientation": "default",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#03050C",
+    "icon": "./assets/icon.png",
+    "scheme": "jarvismobile",
+    "newArchEnabled": true,
+    "ios": {
+      "bundleIdentifier": "com.jarvismobile.app",
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "JARVIS, konuşmanızı cihaz üzerinde metne çevirmek için mikrofonu kullanır. Ses kaydı cihazdan çıkmaz.",
+        "NSCalendarsUsageDescription": "JARVIS, isteğiniz üzerine takvim etkinlikleri oluşturmak ve görüntülemek için takvime erişir.",
+        "NSCalendarsFullAccessUsageDescription": "JARVIS, isteğiniz üzerine takvim etkinlikleri oluşturmak ve görüntülemek için takvime erişir."
+      }
+    },
+    "android": {
+      "package": "com.jarvismobile.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#03050C"
+      },
+      "permissions": [
+        "RECORD_AUDIO",
+        "POST_NOTIFICATIONS",
+        "READ_CALENDAR",
+        "WRITE_CALENDAR",
+        "com.android.alarm.permission.SET_ALARM"
+      ]
+    },
+    "plugins": [
+      "expo-sqlite",
+      "expo-font",
+      [
+        "expo-notifications",
+        {
+          "color": "#2DA8FF"
+        }
+      ],
+      [
+        "expo-calendar",
+        {
+          "calendarPermission": "JARVIS, isteğiniz üzerine takvim etkinlikleri oluşturmak ve görüntülemek için takvime erişir.",
+          "remindersPermission": "JARVIS, hatırlatıcı oluşturmak için hatırlatıcılara erişebilir."
+        }
+      ],
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "JARVIS, konuşmanızı cihaz üzerinde metne çevirmek için mikrofonu kullanır."
+        }
+      ],
+      "llama.rn"
+    ]
+  }
+}
